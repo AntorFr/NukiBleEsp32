@@ -28,6 +28,9 @@
 #define PAIRING_TIMEOUT 30000
 #define HEARTBEAT_TIMEOUT 30000
 
+#define DEBUG_NUKI_CONNECT
+#define DDEBUG_NUKI_COMMUNICATION
+
 #ifdef CONFIG_IDF_TARGET_ESP32P4
 typedef enum {
     ESP_PWR_LVL_N24 = 0,              /*!< Corresponding to -24 dBm */
@@ -554,5 +557,6 @@ class NukiBle : public BLEClientCallbacks, public BleScanner::Subscriber {
 };
 
 } // namespace Nuki
+
 
 #include "NukiBle.hpp"
